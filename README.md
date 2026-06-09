@@ -13,6 +13,7 @@ An AI-powered email processing pipeline with a modern React frontend and a FastA
 - **Compose & Simulate** — Compose outbound emails or simulate inbound ones for testing
 - **Pipeline Metrics** — Track auto-sent, manual queue, and failed email counts
 
+
 ## Tech Stack
 
 ### Backend
